@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+section {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  max-width: 1360px;
+  margin: 0 auto;
+  background: #ffdd81;
+  margin-top: 30px;
+  padding: 30px 30px 10px 30px;
+  border-radius: 20px;
+}
+section h1 {
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #303030;
+  width: 600px;
+  margin-top: 60px;
+}
+section span {
+  font-weight: 800;
+  font-style: italic;
+}
+section .text1 {
+    font-size: 22px;
+    line-height: 30px;
+    color: #303030;
+    width: 560px;
+    margin-top: 30px;
+}
+section button {
+    background: #303030;
+    color: #fff;
+    font-size: 18px;
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin-top: 60px;
+}
+section .btn2 {
+    background: none;
+    color: #303030;
+}
+section .text2 {
+    margin-top: 13px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 100%;
+}
+section .text3 {
+    font-style: italic;
+    font-weight: 400;
+    margin-top: 2px;
+}
+
+
+
+
+.stats-box {
+  background: #e6e6e6;
+  border: 3px solid #cfcfcf;
+  border-radius: 18px;
+  padding: 24px  40px;
+  display: flex;
+  gap: 50px;
+  margin-left:200px;
+
+}
+
+.stat h2 {
+  font-size: 28px;
+  margin: 0 0 10px;
+  color: #222;
+}
+
+.stat p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.3;
+}
